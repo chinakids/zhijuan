@@ -33,7 +33,7 @@ export function EmptyState({ art, title, hint, action, compact, className, dataT
     <div className={cn('flex flex-col items-center justify-center px-6 py-14 text-center', className)} data-testid={dataTestId}>
       {art && <EmptyArt variant={art} className="mb-5 shrink-0" />}
       {title && <p className="text-sm font-medium text-ink-2">{title}</p>}
-      {hint && <p className="mt-1.5 max-w-[26rem] text-xs leading-relaxed text-ink-3">{hint}</p>}
+      {hint && <p className="mt-1.5 max-w-[26rem] text-xs leading-relaxed text-ink-3 text-pretty">{hint}</p>}
       {action && <div className="mt-4">{action}</div>}
     </div>
   )

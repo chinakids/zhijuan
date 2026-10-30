@@ -129,7 +129,7 @@ export default function ProjectGuide({ projectId, projectName, open, onClose }: 
                   <div className={cnStep(active, done)}>
                     <Icon className="h-3.5 w-3.5" />
                   </div>
-                  <span className={`text-[10px] ${active ? 'text-accent' : done ? 'text-ink-2' : 'text-ink-3'}`}>{s.label}</span>
+                  <span className={`text-[11px] ${active ? 'text-accent' : done ? 'text-ink-2' : 'text-ink-3'}`}>{s.label}</span>
                 </div>
               )
             })}

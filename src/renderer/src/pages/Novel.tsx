@@ -1105,7 +1105,7 @@ export default function Novel() {
                 </p>
                 <p className="mt-0.5 flex items-center gap-1 text-[11px] text-ink-3">
                   {multiLine && c.fm && (
-                    <span className="shrink-0 rounded bg-well px-1 py-px text-[10px] text-ink-3">{chapterLine(c.fm)}</span>
+                    <span className="shrink-0 rounded bg-well px-1 py-px text-[11px] text-ink-3">{chapterLine(c.fm)}</span>
                   )}
                   <BookOpen className="h-3 w-3 shrink-0" />
                   <span className="min-w-0 truncate" title={`${c.fm?.['切片'] ?? '未设切片'} · ${c.wordCount} 字`}>{c.fm?.['切片'] ?? '未设切片'} · {c.wordCount} 字</span>
@@ -1270,7 +1270,7 @@ export default function Novel() {
             {syncRetry && (
               <button
                 onClick={() => void doSync(syncRetry.rel)}
-                className="shrink-0 rounded-full border border-hair px-1.5 py-0.5 text-[10px] text-accent transition-colors hover:bg-accent-soft"
+                className="shrink-0 rounded-full border border-hair px-1.5 py-0.5 text-[11px] text-accent transition-colors hover:bg-accent-soft"
               >
                 重试同步
               </button>
@@ -1279,7 +1279,7 @@ export default function Novel() {
               <button
                 data-testid="zj-goto-proposals"
                 onClick={() => window.dispatchEvent(new CustomEvent('zj:open-proposals', { detail: { focusId: keptFocus } }))}
-                className="pointer-events-auto shrink-0 rounded-full border border-hair px-1.5 py-0.5 text-[10px] text-accent transition-colors hover:bg-accent-soft"
+                className="pointer-events-auto shrink-0 rounded-full border border-hair px-1.5 py-0.5 text-[11px] text-accent transition-colors hover:bg-accent-soft"
               >
                 查看提案
               </button>
@@ -1292,7 +1292,7 @@ export default function Novel() {
             <p className="text-[11px] font-medium text-ink-2">本章「涉及人物」清单与正文不一致</p>
             {castCard.unlisted.length > 0 && (
               <>
-                <p className="mt-1.5 text-[10px] font-medium text-ink-3">出场了却未列入</p>
+                <p className="mt-1.5 text-[11px] font-medium text-ink-3">出场了却未列入</p>
                 <ul className="mt-1 space-y-1 text-[11px] text-ink">
                   {castCard.unlisted.map((h) => (
                     <li key={h.name} className="break-all">
@@ -1300,12 +1300,12 @@ export default function Novel() {
                     </li>
                   ))}
                 </ul>
-                <p className="mt-1.5 text-[10px] text-ink-3">真的出场请补入；只是回忆 / 提及一笔可忽略。</p>
+                <p className="mt-1.5 text-[11px] text-ink-3">真的出场请补入；只是回忆 / 提及一笔可忽略。</p>
               </>
             )}
             {castCard.missing.length > 0 && (
               <>
-                <p className="mt-2 text-[10px] font-medium text-ink-3">列入了却未出场</p>
+                <p className="mt-2 text-[11px] font-medium text-ink-3">列入了却未出场</p>
                 <ul className="mt-1 space-y-1 text-[11px] text-ink">
                   {castCard.missing.map((h) => (
                     <li key={h.name} className="break-all">
@@ -1314,7 +1314,7 @@ export default function Novel() {
                     </li>
                   ))}
                 </ul>
-                <p className="mt-1.5 text-[10px] text-ink-3">可能已删戏，或用了未登记的别称；不需要出场就移出清单。</p>
+                <p className="mt-1.5 text-[11px] text-ink-3">可能已删戏，或用了未登记的别称；不需要出场就移出清单。</p>
               </>
             )}
             <div className="mt-2 flex items-center gap-2">

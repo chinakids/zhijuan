@@ -78,14 +78,14 @@ export default function AnnoDrawer({ annotations, open, onClose, jump, onHoverRo
                 <div className="flex items-center gap-2">
                   <span
                     className={cn(
-                      'inline-flex h-5 min-w-5 shrink-0 items-center justify-center rounded-full px-1.5 text-[10px] font-medium',
+                      'inline-flex h-5 min-w-5 shrink-0 items-center justify-center rounded-full px-1.5 text-[11px] font-medium',
                       jumpable ? 'bg-warn-soft text-warn' : 'bg-surface-2 text-ink-3'
                     )}
                   >
                     {rowBadge(a, i)}
                   </span>
-                  <span className="shrink-0 text-[10px] text-ink-3">#{a.row ?? i + 1}</span>
-                  <span className="ml-auto shrink-0 text-[10px] text-ink-3">{jumpable ? '点击定位' : '正文中未命中'}</span>
+                  <span className="shrink-0 text-[11px] text-ink-3">#{a.row ?? i + 1}</span>
+                  <span className="ml-auto shrink-0 text-[11px] text-ink-3">{jumpable ? '点击定位' : '正文中未命中'}</span>
                 </div>
                 <p className="mt-1.5 whitespace-pre-wrap text-xs leading-relaxed text-ink-2">{a.note || '（无批注意图）'}</p>
                 {a.before.length > 0 && (

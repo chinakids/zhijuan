@@ -74,7 +74,7 @@ export default function AskCard({ id, batch, questions, onAnswered, answered, ca
       <div className="space-y-3">
         {questions.map((q, qi) => (
           <div key={q.id}>
-            {q.header && <div className="text-[10px] font-medium uppercase tracking-wide text-ink-3">{q.header}</div>}
+            {q.header && <div className="text-[11px] font-medium uppercase tracking-wide text-ink-3">{q.header}</div>}
             <div className="text-xs leading-5 text-ink">{q.question}</div>
             {q.options?.length ? (
               <div className="mt-1.5 space-y-1">
@@ -112,7 +112,7 @@ export default function AskCard({ id, batch, questions, onAnswered, answered, ca
                       </span>
                       <span>
                         <span className="block text-xs text-ink">{op.label}</span>
-                        {op.description && <span className="block text-[10px] leading-4 text-ink-3">{op.description}</span>}
+                        {op.description && <span className="block text-[11px] leading-4 text-ink-3">{op.description}</span>}
                       </span>
                     </button>
                   )

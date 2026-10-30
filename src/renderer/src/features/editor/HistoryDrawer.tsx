@@ -168,7 +168,7 @@ export default function HistoryDrawer({ projectId, rel, open, onClose }: Props) 
         ) : (
           <>
             <div className="flex shrink-0 items-center gap-px border-b border-hair px-3 py-1.5">
-              <span className="px-1 py-0.5 text-[10px] text-ink-3">共 {snaps.length} 版（新→旧，最多 50 版）</span>
+              <span className="px-1 py-0.5 text-[11px] text-ink-3">共 {snaps.length} 版（新→旧，最多 50 版）</span>
             </div>
             {/* 版本列表：行式（HIG Lists「row-based…easy to scan」）——时间主列 + 字节副列 + 选中态 aria-pressed（2026-09-21） */}
             <ScrollArea className="max-h-[180px] shrink-0 border-b border-hair">
@@ -187,11 +187,11 @@ export default function HistoryDrawer({ projectId, rel, open, onClose }: Props) 
                       )}
                       title={`${fmtTime(s.name)} · ${s.size} 字节${i === 0 ? ' · 最新' : ''}`}
                     >
-                      <span className={cn('w-9 shrink-0 text-right font-mono text-[10px]', selected ? 'text-accent/70' : 'text-ink-3')}>
+                      <span className={cn('w-9 shrink-0 text-right font-mono text-[11px]', selected ? 'text-accent/70' : 'text-ink-3')}>
                         {i === 0 ? '最新' : `v${snaps.length - i}`}
                       </span>
                       <span className="min-w-0 flex-1 truncate">{fmtTime(s.name)}</span>
-                      <span className="shrink-0 text-[10px] text-ink-3">{s.size} 字节</span>
+                      <span className="shrink-0 text-[11px] text-ink-3">{s.size} 字节</span>
                     </button>
                   )
                 })}
@@ -205,7 +205,7 @@ export default function HistoryDrawer({ projectId, rel, open, onClose }: Props) 
                   {syncIssues.length > 0 && <GuardIssuesNote issues={syncIssues} projectId={projectId} />}
                   {syncRetry && (
                     <button
-                      className="shrink-0 rounded-md border border-hair bg-surface px-1.5 py-0.5 text-[10px] text-accent transition-colors hover:bg-accent-soft"
+                      className="shrink-0 rounded-md border border-hair bg-surface px-1.5 py-0.5 text-[11px] text-accent transition-colors hover:bg-accent-soft"
                       onClick={() => void runSync()}
                     >
                       重试同步
@@ -225,7 +225,7 @@ export default function HistoryDrawer({ projectId, rel, open, onClose }: Props) 
                       {view.rows.map((r, i) => (
                         <div key={i}>
                           {r.skipped !== undefined && r.skipped > 0 && (
-                            <div className="px-2 py-0.5 text-center text-[10px] text-ink-3">⋯ 省略 {r.skipped} 行</div>
+                            <div className="px-2 py-0.5 text-center text-[11px] text-ink-3">⋯ 省略 {r.skipped} 行</div>
                           )}
                           <div
                             className={cn(
@@ -240,7 +240,7 @@ export default function HistoryDrawer({ projectId, rel, open, onClose }: Props) 
                           </div>
                         </div>
                       ))}
-                      {view.truncated && <div className="px-2 py-1 text-center text-[10px] text-ink-3">（差异过多，仅显示前 {DIFF_MAX_ROWS} 行）</div>}
+                      {view.truncated && <div className="px-2 py-1 text-center text-[11px] text-ink-3">（差异过多，仅显示前 {DIFF_MAX_ROWS} 行）</div>}
                     </div>
                   ) : (
                     <div className="rounded-lg border border-hair bg-surface p-4 text-center text-xs text-ink-3">该版本与当前正文完全一致，无差异。</div>
@@ -258,7 +258,7 @@ export default function HistoryDrawer({ projectId, rel, open, onClose }: Props) 
                       <RotateCcw className="mr-1" />
                       {confirming ? '再次点击确认恢复' : '恢复此版本'}
                     </Button>
-                    <span className="text-[10px] text-ink-3">恢复前会自动留存当前版本，误点可在列表找回。</span>
+                    <span className="text-[11px] text-ink-3">恢复前会自动留存当前版本，误点可在列表找回。</span>
                   </div>
                 </>
               )}

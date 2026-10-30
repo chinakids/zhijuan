@@ -118,7 +118,7 @@ export function GuardIssuesNote({
           e.stopPropagation()
           setOpen((o) => !o)
         }}
-        className="inline-flex shrink-0 items-center gap-0.5 rounded-full border border-warn/40 bg-warn-soft px-1.5 py-0.5 text-[10px] text-warn transition-colors hover:border-warn/70"
+        className="inline-flex shrink-0 items-center gap-0.5 rounded-full border border-warn/40 bg-warn-soft px-1.5 py-0.5 text-[11px] text-warn transition-colors hover:border-warn/70"
       >
         <ShieldAlert className="h-3 w-3" />
         {guardIssueSummary(issues)}
@@ -142,7 +142,7 @@ export function GuardIssuesNote({
                   void quickCreateAll()
                 }}
                 title={`按人物档案模板为 ${unfiledOpen.length} 名未建档人物建档，下次同步不再拦截`}
-                className="inline-flex shrink-0 items-center gap-0.5 rounded border border-accent/50 px-1.5 py-0.5 text-[10px] text-accent transition-colors hover:bg-accent-soft disabled:opacity-50"
+                className="inline-flex shrink-0 items-center gap-0.5 rounded border border-accent/50 px-1.5 py-0.5 text-[11px] text-accent transition-colors hover:bg-accent-soft disabled:opacity-50"
               >
                 {bulkBusy ? (
                   '建档中…'
@@ -164,7 +164,7 @@ export function GuardIssuesNote({
                   <div className="flex items-center gap-1.5">
                     <span
                       className={cn(
-                        'shrink-0 rounded px-1 py-px text-[10px]',
+                        'shrink-0 rounded px-1 py-px text-[11px]',
                         done
                           ? 'bg-success-soft text-success'
                           : it.action === 'corrected'
@@ -188,7 +188,7 @@ export function GuardIssuesNote({
                           void quickCreate(it)
                         }}
                         title="按人物档案模板快速建档，下次同步不再拦截"
-                        className="ml-auto inline-flex shrink-0 items-center gap-0.5 rounded border border-accent/50 px-1 py-px text-[10px] text-accent transition-colors hover:bg-accent-soft disabled:opacity-50"
+                        className="ml-auto inline-flex shrink-0 items-center gap-0.5 rounded border border-accent/50 px-1 py-px text-[11px] text-accent transition-colors hover:bg-accent-soft disabled:opacity-50"
                       >
                         {busy ? '建档中…' : (
                           <>

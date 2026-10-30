@@ -128,7 +128,7 @@ export default function StructureCheckDrawer({ projectId, open, onClose }: Props
               {line.points.map((p, pi) => (
                 <div key={pi} className="mb-2 rounded-lg border border-hair bg-surface p-3">
                   <div className="flex items-start gap-2">
-                    <span className="mt-0.5 shrink-0 rounded bg-accent-soft px-1.5 py-0.5 text-[10px] font-medium text-accent">{p.role}</span>
+                    <span className="mt-0.5 shrink-0 rounded bg-accent-soft px-1.5 py-0.5 text-[11px] font-medium text-accent">{p.role}</span>
                     <div className="min-w-0 flex-1">
                       <p className="text-xs leading-snug text-ink">{p.chapter}</p>
                       <p className="mt-1 text-xs text-ink-2">{p.note}</p>
@@ -150,7 +150,7 @@ export default function StructureCheckDrawer({ projectId, open, onClose }: Props
                   <div className="flex items-start gap-2">
                     <span
                       className={cn(
-                        'mt-0.5 shrink-0 rounded px-1.5 py-0.5 text-[10px] font-medium',
+                        'mt-0.5 shrink-0 rounded px-1.5 py-0.5 text-[11px] font-medium',
                         e.status === 'settled' ? 'bg-success-soft text-success' : 'bg-warn-soft text-warn'
                       )}
                     >

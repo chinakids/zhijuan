@@ -235,7 +235,7 @@ export default function Timeline() {
                         <p className="flex items-center gap-2 text-sm font-medium text-ink">
                           <span className="truncate" title={`${no ? `第${no}章` : s.chapter} · ${s.name}`}>{no ? `第${no}章` : s.chapter} · {s.name}</span>
                           {multi && (
-                            <span className="shrink-0 rounded bg-well px-1.5 py-px text-[10px] font-normal text-ink-3">
+                            <span className="shrink-0 rounded bg-well px-1.5 py-px text-[11px] font-normal text-ink-3">
                               {s.line}
                             </span>
                           )}

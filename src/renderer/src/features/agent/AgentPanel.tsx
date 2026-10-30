@@ -161,7 +161,7 @@ function ToolActivity({ tool, args, done, toolOk, summary, startedAt, elapsedMs,
           <LoadingIndicator size={12} className="shrink-0 text-accent" />
         )}
         {step && (
-          <span data-testid="zj-step" className="shrink-0 text-[10px] leading-none text-ink-3">
+          <span data-testid="zj-step" className="shrink-0 text-[11px] leading-none text-ink-3">
             {step.no}/{step.total}
           </span>
         )}
@@ -171,15 +171,15 @@ function ToolActivity({ tool, args, done, toolOk, summary, startedAt, elapsedMs,
           <span
             data-testid="zj-continued"
             title="同一文档的续读片段（offset 续读链：前面的读取已提示「可传 offset=… 继续读」）"
-            className="shrink-0 text-[10px] text-accent"
+            className="shrink-0 text-[11px] text-accent"
           >
             续读
           </span>
         )}
         {/* 参数行：truncate 单行 + title 全量（原 break-all 会把 CJK 文件名逐字竖排——F-20260912-06 修复） */}
-        {args && <span className="min-w-0 flex-1 truncate font-mono text-[10px] leading-4 text-ink-3" title={args}>{args}</span>}
+        {args && <span className="min-w-0 flex-1 truncate font-mono text-[11px] leading-4 text-ink-3" title={args}>{args}</span>}
         {anyCancelled && !failed && (
-          <span data-testid="zj-tool-cancelled" className="shrink-0 text-[10px] text-ink-3">
+          <span data-testid="zj-tool-cancelled" className="shrink-0 text-[11px] text-ink-3">
             已取消
           </span>
         )}
@@ -187,7 +187,7 @@ function ToolActivity({ tool, args, done, toolOk, summary, startedAt, elapsedMs,
           <span
             data-testid="zj-chain-recovered"
             title="本链曾有一步失败，后续步骤已成功恢复；失败详情可由本行「展开」查看"
-            className="shrink-0 text-[10px] text-success"
+            className="shrink-0 text-[11px] text-success"
           >
             已恢复
           </span>
@@ -212,16 +212,16 @@ function ToolActivity({ tool, args, done, toolOk, summary, startedAt, elapsedMs,
           <span className={cn('min-w-0 flex-1 truncate', failed ? 'text-danger' : 'text-ink-3')} title={failedSummary}>{failedSummary}</span>
         )}
         {live != null && (
-          <span className="shrink-0 whitespace-nowrap text-[10px] text-accent">已 {fmtDur(live)}</span>
+          <span className="shrink-0 whitespace-nowrap text-[11px] text-accent">已 {fmtDur(live)}</span>
         )}
         {!done && !anyCancelled && live == null && elapsedMs != null && (
-          <span className="shrink-0 whitespace-nowrap text-[10px] text-accent">已 {fmtDur(elapsedMs)}</span>
+          <span className="shrink-0 whitespace-nowrap text-[11px] text-accent">已 {fmtDur(elapsedMs)}</span>
         )}
         {/* 终态统一显示耗时：完成/失败/已取消（取消=settleTrailingTools 冻结的真实耗时——作者可见「跑了多久才被停」的等待成本）；
             链组头显示组内合计（aggElapsedMs，title 注明 N 步合计） */}
         {shownElapsed != null && (done || anyCancelled || aggElapsedMs != null) && (
           <span
-            className="shrink-0 whitespace-nowrap text-[10px] text-ink-3"
+            className="shrink-0 whitespace-nowrap text-[11px] text-ink-3"
             title={aggElapsedMs != null && aggCount != null && aggCount > 1 ? `本组 ${aggCount} 步工具调用合计耗时` : undefined}
           >
             {fmtDur(shownElapsed)}
@@ -233,14 +233,14 @@ function ToolActivity({ tool, args, done, toolOk, summary, startedAt, elapsedMs,
         <div data-testid="zj-tool-detail-body" className="space-y-1.5 border-t border-hair px-2.5 py-2">
           {prettyArgs != null && (
             <div>
-              <p className="mb-0.5 text-[10px] font-medium text-ink-3">参数</p>
-              <pre className="max-h-36 overflow-auto whitespace-pre-wrap break-all rounded bg-surface-2 px-2 py-1 font-mono text-[10px] leading-4 text-ink-2">{prettyArgs}</pre>
+              <p className="mb-0.5 text-[11px] font-medium text-ink-3">参数</p>
+              <pre className="max-h-36 overflow-auto whitespace-pre-wrap break-all rounded bg-surface-2 px-2 py-1 font-mono text-[11px] leading-4 text-ink-2">{prettyArgs}</pre>
             </div>
           )}
           {result != null && (
             <div>
-              <p className="mb-0.5 text-[10px] font-medium text-ink-3">结果</p>
-              <pre className={cn('max-h-48 overflow-auto whitespace-pre-wrap break-all rounded px-2 py-1 font-mono text-[10px] leading-4', failed ? 'bg-danger-soft/60 text-danger' : 'bg-surface-2 text-ink-2')}>{result}</pre>
+              <p className="mb-0.5 text-[11px] font-medium text-ink-3">结果</p>
+              <pre className={cn('max-h-48 overflow-auto whitespace-pre-wrap break-all rounded px-2 py-1 font-mono text-[11px] leading-4', failed ? 'bg-danger-soft/60 text-danger' : 'bg-surface-2 text-ink-2')}>{result}</pre>
             </div>
           )}
         </div>
@@ -264,7 +264,7 @@ function ToolChain({ msgs, onFailGuide }: { msgs: AgentMsg[]; onFailGuide?: (too
   const idxOf = (m: AgentMsg) => msgs.indexOf(m)
   return (
     <div data-testid="zj-tool-chain" className="w-full px-1 py-0.5">
-      <div className="mb-1.5 flex items-center gap-1 px-0.5 text-[10px] text-ink-3">
+      <div className="mb-1.5 flex items-center gap-1 px-0.5 text-[11px] text-ink-3">
         <Waypoints className="h-3 w-3 shrink-0" />
         <span>工具链</span>
         <span data-testid="zj-chain-count">· {msgs.length} 步</span>
@@ -308,7 +308,7 @@ function ToolChain({ msgs, onFailGuide }: { msgs: AgentMsg[]; onFailGuide?: (too
                   <button
                     onClick={() => setOpened((s) => ({ ...s, [gi]: !isOpen }))}
                     title={isOpen ? '收起其余步骤' : '展开该工具的每一步'}
-                    className="shrink-0 rounded px-1 py-0.5 text-[10px] text-ink-3 transition-colors hover:bg-surface-2 hover:text-ink"
+                    className="shrink-0 rounded px-1 py-0.5 text-[11px] text-ink-3 transition-colors hover:bg-surface-2 hover:text-ink"
                   >
                     ×{g.length} {isOpen ? '收起' : '展开'}
                   </button>
@@ -426,9 +426,9 @@ function EditCard({ id, file, edits, state, error, projectId, onChanged }: {
       <div className="flex items-center gap-1.5">
         <FileText className="h-3.5 w-3.5 shrink-0 text-accent" />
         <span className="min-w-0 flex-1 truncate text-xs font-medium" title={file}>{file}</span>
-        {st === 'applied' && <span className="rounded-full bg-success-soft px-2 py-0.5 text-[10px] text-success">已采纳，已写入</span>}
-        {st === 'rejected' && <span className="rounded-full bg-surface-2 px-2 py-0.5 text-[10px] text-ink-3">已拒绝</span>}
-        {st === 'error' && <span className="rounded-full bg-danger-soft px-2 py-0.5 text-[10px] text-danger">采纳失败</span>}
+        {st === 'applied' && <span className="rounded-full bg-success-soft px-2 py-0.5 text-[11px] text-success">已采纳，已写入</span>}
+        {st === 'rejected' && <span className="rounded-full bg-surface-2 px-2 py-0.5 text-[11px] text-ink-3">已拒绝</span>}
+        {st === 'error' && <span className="rounded-full bg-danger-soft px-2 py-0.5 text-[11px] text-danger">采纳失败</span>}
       </div>
       <div className="mt-2 space-y-2">
         {edits.map((ed, i) => (
@@ -452,7 +452,7 @@ function EditCard({ id, file, edits, state, error, projectId, onChanged }: {
           <Button size="sm" variant="outline" className="h-7 px-2.5 text-xs [&_svg]:size-3" onClick={() => useAgentStore.getState().setEditState(id, 'rejected')} disabled={busy}>
             <X className="mr-1" /> 拒绝
           </Button>
-          <span className="text-[10px] text-ink-3">择优后再采纳，采纳即写入 {file}</span>
+          <span className="text-[11px] text-ink-3">择优后再采纳，采纳即写入 {file}</span>
         </div>
       )}
       {st === 'error' && error && <p className="mt-2 rounded-md bg-danger-soft px-2 py-1 text-xs text-danger">{error}</p>}
@@ -480,7 +480,7 @@ function EditCard({ id, file, edits, state, error, projectId, onChanged }: {
           >
             <X className="mr-1" /> 拒绝
           </Button>
-          <span className="text-[10px] text-ink-3">原文可能已变化：重试重新比对，或拒绝放弃</span>
+          <span className="text-[11px] text-ink-3">原文可能已变化：重试重新比对，或拒绝放弃</span>
         </div>
       )}
       {sync && (
@@ -489,7 +489,7 @@ function EditCard({ id, file, edits, state, error, projectId, onChanged }: {
           {sync.issues.length > 0 && <GuardIssuesNote issues={sync.issues} projectId={projectId} className="shrink-0" />}
           {sync.retry && (
             <button
-              className="shrink-0 rounded-md border border-hair px-1.5 py-0.5 text-[10px] text-accent transition-colors hover:bg-accent-soft disabled:opacity-60"
+              className="shrink-0 rounded-md border border-hair px-1.5 py-0.5 text-[11px] text-accent transition-colors hover:bg-accent-soft disabled:opacity-60"
               disabled={syncBusy || busy}
               onClick={() => void runSync()}
             >
@@ -1555,7 +1555,7 @@ export default function AgentPanel(props: AgentPanelProps) {
       )}
       {/* 上下文用量（发送按钮左侧）：分解口径与主进程装配同源（Claude Code /context 范式）——
           对话=可见历史+输入；装配=写作上下文预算上限（shared/contextCaps，与主进程同源）；@注入=引用预算 */}
-      <div className="pointer-events-none absolute inset-x-2.5 bottom-2 flex items-center gap-1 text-[10px] text-ink-3">
+      <div className="pointer-events-none absolute inset-x-2.5 bottom-2 flex items-center gap-1 text-[11px] text-ink-3">
         <span>对话 {fmtCtx(ctxChars)}</span>
         {props.chapterRel && (
           <span className="opacity-60">· 装配 ≤{fmtCtx(WCTX_MAX)}</span>
@@ -1824,7 +1824,7 @@ export default function AgentPanel(props: AgentPanelProps) {
               {queuedEntries.map((q) => (
                 <div key={q.qid} data-testid="agent-queue-item" className="flex justify-end">
                   <div className="relative max-w-[92%] rounded-xl border border-hair bg-well px-3 py-2 pr-12 text-[13px] leading-relaxed text-ink-2">
-                    <div className="mb-0.5 pr-9 text-[10px] leading-4 text-ink-3">
+                    <div className="mb-0.5 pr-9 text-[11px] leading-4 text-ink-3">
                       已排队 · {q.kind === 'cmd' ? '命令' : '消息'} · 完成后按序发送
                     </div>
                     <div className="whitespace-pre-wrap break-words">{q.text}</div>
@@ -1901,12 +1901,12 @@ export default function AgentPanel(props: AgentPanelProps) {
                 <CircleX className="mt-0.5 h-3 w-3 shrink-0 text-danger" />
                 <div className="min-w-0 flex-1">
                   <p className="text-xs font-medium text-danger">引擎离线，无法发送</p>
-                  <p className="break-all text-[10px] leading-4 text-ink-2" title={engineOff}>{engineOff}</p>
+                  <p className="break-all text-[11px] leading-4 text-ink-2" title={engineOff}>{engineOff}</p>
                 </div>
                 <button
                   onClick={() => void checkEngine()}
                   title="重新探测引擎状态"
-                  className="shrink-0 whitespace-nowrap rounded-full border border-hair bg-surface px-2 py-0.5 text-[10px] text-ink-2 hover:text-ink"
+                  className="shrink-0 whitespace-nowrap rounded-full border border-hair bg-surface px-2 py-0.5 text-[11px] text-ink-2 hover:text-ink"
                 >
                   重试
                 </button>

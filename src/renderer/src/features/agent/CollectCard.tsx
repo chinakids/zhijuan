@@ -87,22 +87,22 @@ export default function CollectCard({
         <span className="min-w-0 flex-1 truncate text-xs font-medium" title="agent 建议采集的素材，确认后创建采集任务">
           建议采集素材
         </span>
-        {st === 'created' && <span className="rounded-full bg-success-soft px-2 py-0.5 text-[10px] text-success">已创建</span>}
-        {st === 'ignored' && <span className="rounded-full bg-ink-soft px-2 py-0.5 text-[10px] text-ink-3">已忽略</span>}
+        {st === 'created' && <span className="rounded-full bg-success-soft px-2 py-0.5 text-[11px] text-success">已创建</span>}
+        {st === 'ignored' && <span className="rounded-full bg-ink-soft px-2 py-0.5 text-[11px] text-ink-3">已忽略</span>}
       </div>
       <p className="mt-1.5 text-[11px] leading-4 text-ink">{suggestion.demand}</p>
       {suggestion.keywords.length > 0 && (
         <div className="mt-1.5 flex flex-wrap gap-1">
           {suggestion.keywords.map((k) => (
-            <span key={k} className="rounded-full bg-surface-2 px-1.5 py-0.5 text-[10px] text-ink-2">
+            <span key={k} className="rounded-full bg-surface-2 px-1.5 py-0.5 text-[11px] text-ink-2">
               {k}
             </span>
           ))}
         </div>
       )}
-      {suggestion.note && <p className="mt-1.5 text-[10px] leading-4 text-ink-3">{suggestion.note}</p>}
+      {suggestion.note && <p className="mt-1.5 text-[11px] leading-4 text-ink-3">{suggestion.note}</p>}
       <div className="mt-2 flex items-center gap-1.5">
-        <span className="shrink-0 text-[10px] text-ink-3">类别</span>
+        <span className="shrink-0 text-[11px] text-ink-3">类别</span>
         <input
           value={category}
           onChange={(e) => setCategory(e.target.value)}
@@ -135,23 +135,23 @@ export default function CollectCard({
       </div>
       {cats != null && cats.length > 0 && (
         <div className="mt-1.5 flex flex-wrap items-center gap-1">
-          <span className="text-[10px] text-ink-3">现有类别：</span>
+          <span className="text-[11px] text-ink-3">现有类别：</span>
           {cats.map((c) => (
             <button
               key={c}
               type="button"
               onClick={() => setCategory(c)}
               data-testid={'zj-collect-cat-' + c}
-              className="rounded-full border border-hair px-1.5 py-px text-[10px] text-ink-2 transition-colors hover:border-accent/60 hover:text-accent"
+              className="rounded-full border border-hair px-1.5 py-px text-[11px] text-ink-2 transition-colors hover:border-accent/60 hover:text-accent"
             >
               {c}
             </button>
           ))}
         </div>
       )}
-      {busy && <p className="mt-1.5 text-[10px] leading-4 text-ink-3">正在创建…</p>}
+      {busy && <p className="mt-1.5 text-[11px] leading-4 text-ink-3">正在创建…</p>}
       {st === 'created' && result && (
-        <p className="mt-1.5 text-[10px] leading-4 text-ink-3" data-testid="zj-collect-result">
+        <p className="mt-1.5 text-[11px] leading-4 text-ink-3" data-testid="zj-collect-result">
           {result}
         </p>
       )}

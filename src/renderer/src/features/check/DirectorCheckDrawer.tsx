@@ -173,7 +173,7 @@ export default function DirectorCheckDrawer({ projectId, chapter, open, onClose,
                     {rows.map((it, i) => (
                       <div key={sec.key + i} className={cn('mb-2 rounded-lg border bg-surface p-3', it.status === 'broken' || it.status === 'missed' ? 'border-danger/40' : 'border-hair')}>
                         <div className="flex items-start gap-2">
-                          <span className={cn('mt-0.5 shrink-0 rounded px-1.5 py-0.5 text-[10px] font-medium', sec.color(it.status))}>{sec.label(it.status)}</span>
+                          <span className={cn('mt-0.5 shrink-0 rounded px-1.5 py-0.5 text-[11px] font-medium', sec.color(it.status))}>{sec.label(it.status)}</span>
                           <div className="min-w-0 flex-1">
                             <p className="text-xs leading-snug text-ink">
                               {it.status === 'broken' || it.status === 'missed' ? <span className="mr-1 text-danger">▲</span> : it.status === 'paid' || it.status === 'done' || it.status === 'kept' || it.status === 'aligned' ? <span className="mr-1 text-success"><Check className="inline h-3 w-3" /></span> : null}
@@ -192,7 +192,7 @@ export default function DirectorCheckDrawer({ projectId, chapter, open, onClose,
                                     ? `只重写「第 ${i + 1} 段」的草稿（其余段保留），写好后可再点「兑现检查」重查`
                                     : '本章还没有分幕草稿：先在左侧点「分幕生成」，再来重写这一段'
                                 }
-                                className="mt-1.5 flex shrink-0 items-center gap-1 whitespace-nowrap rounded-md border border-warn px-1.5 py-0.5 text-[10px] text-warn transition-colors hover:border-accent hover:text-accent disabled:opacity-40"
+                                className="mt-1.5 flex shrink-0 items-center gap-1 whitespace-nowrap rounded-md border border-warn px-1.5 py-0.5 text-[11px] text-warn transition-colors hover:border-accent hover:text-accent disabled:opacity-40"
                               >
                                 <RefreshCw className={cn('h-2.5 w-2.5', rewriting && 'animate-spin')} />
                                 {rewriting ? '重写中…' : `重写第 ${i + 1} 段`}

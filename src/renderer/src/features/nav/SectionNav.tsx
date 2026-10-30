@@ -90,7 +90,7 @@ export default function SectionNav({ projectId, projectName, counts, pending = 0
               (placeholder ? (
                 <span aria-hidden="true" data-testid="zs-nav-count-skeleton" className="h-[18px] w-7 animate-pulse rounded-full bg-well/80" />
               ) : (
-                <span className="rounded-full bg-well px-1.5 py-0.5 text-[10px] leading-none text-ink-3">
+                <span className="rounded-full bg-well px-1.5 py-0.5 text-[11px] leading-none text-ink-3">
                   {counts[it.key as keyof NavCounts] ?? 0}
                 </span>
               ))}
@@ -110,7 +110,7 @@ export default function SectionNav({ projectId, projectName, counts, pending = 0
               <ListChecks className="h-4 w-4" />
               {pending > 0 ? '待确认提案' : '已过期提案'}
             </span>
-            <span className="rounded-full bg-warn-soft px-1.5 py-0.5 text-[10px] leading-none text-warn">
+            <span className="rounded-full bg-warn-soft px-1.5 py-0.5 text-[11px] leading-none text-warn">
               {Math.max(pending, stale)}
             </span>
           </button>

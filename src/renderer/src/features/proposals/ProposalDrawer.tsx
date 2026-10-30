@@ -222,17 +222,17 @@ function ItemCard({ p, projectId, onChanged, err, onErr, focused, lineOf, showLi
         <FileText className="h-3.5 w-3.5 shrink-0 text-accent" />
         <span className="truncate text-sm font-medium" title={it?.target}>{it?.target}</span>
         <span className="flex-1" />
-        <span className={cn('rounded-full px-2 py-0.5 text-[10px]', st.cls)}>{st.text}</span>
+        <span className={cn('rounded-full px-2 py-0.5 text-[11px]', st.cls)}>{st.text}</span>
       </div>
       <p className="mt-1.5 text-xs text-ink-2">理由：{it?.reason}</p>
       {/* 元信息行（2026-10-28 体验层）：章（剥 正文/ 与 .md，全量路径进 title）/ 线名徽标（仅多线项目，
           与 Novel 章列「multiLine 才显示线」同口径）/ 切片 / 生成时间。
           旧实现整行包在 (p.chapter||p.slice) 里——检查类提案（audit，chapter/slice 皆空）连「生成于」
           都看不见，作者无从判断这条建议多老；现改为常显，缺什么少显示什么（HIG Lists：每行都要能定位自己）。 */}
-      <p className="mt-1 flex items-center gap-2 text-[10px] text-ink-3" data-testid="proposal-meta">
+      <p className="mt-1 flex items-center gap-2 text-[11px] text-ink-3" data-testid="proposal-meta">
         {p.chapter && <span className="truncate" title={p.chapter}>章：{chapterDisplayName(p.chapter)}</span>}
         {showLine && line && (
-          <span className="shrink-0 rounded bg-well px-1 py-px text-[10px] text-ink-2" title={`所属时间线：${line}`} data-testid="proposal-line">{line}</span>
+          <span className="shrink-0 rounded bg-well px-1 py-px text-[11px] text-ink-2" title={`所属时间线：${line}`} data-testid="proposal-line">{line}</span>
         )}
         {p.slice && <span className="truncate" title={p.slice}>切片：{p.slice}</span>}
         <span className="shrink-0" title={`生成于 ${new Date(p.createdAt).toLocaleString('zh-CN')}`}>生成于 {fmtCreated(p.createdAt)}</span>
@@ -296,7 +296,7 @@ function ItemCard({ p, projectId, onChanged, err, onErr, focused, lineOf, showLi
             <RotateCcw className="mr-1" /> 重新提议
           </Button>
         )}
-        <span className="text-[10px] text-ink-3">来自：{p.source === 'slice-sync' ? '正文保存同步' : p.source === 'annotation-sync' ? '批注同步' : p.source === 'audit' ? '检查' : 'agent'}</span>
+        <span className="text-[11px] text-ink-3">来自：{p.source === 'slice-sync' ? '正文保存同步' : p.source === 'annotation-sync' ? '批注同步' : p.source === 'audit' ? '检查' : 'agent'}</span>
       </div>
       {err && <p data-testid="proposal-card-err" className="mt-2 rounded-md bg-danger-soft px-2 py-1 text-xs text-danger">{err}</p>}
     </div>

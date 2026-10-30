@@ -34,7 +34,7 @@ export default function WindowChrome() {
       style={{ WebkitAppRegion: 'drag' } as React.CSSProperties}
     >
       <span className="mr-3 text-xs font-semibold tracking-[0.2em] text-ink-2">织卷</span>
-      <span className="text-[10px] text-ink-3">ZHĪJUǍN</span>
+      <span className="text-[11px] text-ink-3">ZHĪJUǍN</span>
       <span className="mx-3 h-3.5 w-px bg-hair" />
       <span className="min-w-0 flex-1 truncate text-xs text-ink-2" title={atHome ? '项目库' : title}>
         {atHome ? '项目库' : title || '\u00a0'}

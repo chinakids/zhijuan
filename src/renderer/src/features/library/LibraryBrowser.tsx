@@ -429,7 +429,7 @@ export default function LibraryBrowser({ openDoc, searchActions }: LibraryBrowse
                 <span className={cn('min-w-0 flex-1 truncate text-sm', selCat === node.name && !editorRel ? 'font-medium text-accent' : 'text-ink')} title={node.name}>
                   {node.name}
                 </span>
-                <span className="shrink-0 text-[10px] text-ink-3">{node.count}</span>
+                <span className="shrink-0 text-[11px] text-ink-3">{node.count}</span>
               </button>
               {/* 类别行 ⋯：改名 / 删除（破坏性项置末 + danger；与素材卡行菜单同形制）。
                   触发按钮独立于行按钮（button 不能嵌套 button），悬停/聚焦时显现，触控与键盘仍可点。 */}
@@ -590,7 +590,7 @@ export default function LibraryBrowser({ openDoc, searchActions }: LibraryBrowse
                         <div className="flex items-center gap-2">
                           <FileText className="h-3.5 w-3.5 shrink-0 text-ink-3" />
                           <span className="truncate text-sm font-medium text-ink" title={h.name}>{h.name}</span>
-                          <span className="shrink-0 rounded-full bg-surface-2 px-1.5 py-0.5 text-[10px] text-ink-2">
+                          <span className="shrink-0 rounded-full bg-surface-2 px-1.5 py-0.5 text-[11px] text-ink-2">
                             {h.field === 'name' ? '文件名' : '正文'}
                           </span>
                         </div>
@@ -622,7 +622,7 @@ export default function LibraryBrowser({ openDoc, searchActions }: LibraryBrowse
                         <div className="flex items-center gap-2">
                           <FileText className="h-3.5 w-3.5 shrink-0 text-ink-3" />
                           <span className="truncate text-sm font-medium text-ink" title={f.name.replace(/\.md$/, '')}>{f.name.replace(/\.md$/, '')}</span>
-                          {sub && <span className="shrink-0 text-[10px] text-ink-3">{sub}/</span>}
+                          {sub && <span className="shrink-0 text-[11px] text-ink-3">{sub}/</span>}
                           <span className="ml-auto shrink-0 text-xs text-ink-3">
                             {new Date(f.mtime).toLocaleDateString('zh-CN')}
                           </span>
@@ -630,7 +630,7 @@ export default function LibraryBrowser({ openDoc, searchActions }: LibraryBrowse
                         {meta && meta.tags.length > 0 && (
                           <div className="mt-1 flex flex-wrap gap-1">
                             {meta.tags.map((t) => (
-                              <span key={t} className="rounded-full bg-surface-2 px-1.5 py-0.5 text-[10px] text-ink-2">
+                              <span key={t} className="rounded-full bg-surface-2 px-1.5 py-0.5 text-[11px] text-ink-2">
                                 {t}
                               </span>
                             ))}

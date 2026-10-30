@@ -435,7 +435,7 @@ export default function Settings() {
   const cur = SECTIONS.find((s) => s.key === section)
   return (
     <div className="flex h-full">
-      <aside className="flex w-52 shrink-0 flex-col gap-1 border-r border-hair bg-surface-2 p-3">
+      <aside className="flex w-56 shrink-0 flex-col gap-1 border-r border-hair bg-surface-2 p-3">
         <button
           type="button"
           data-testid="settings-back"
@@ -469,12 +469,12 @@ export default function Settings() {
             </span>
             <span className="min-w-0">
               <span className={cn('block truncate text-sm', section === s.key ? 'font-medium text-accent' : 'text-ink')} title={s.label}>{s.label}</span>
-              <span className="block truncate text-[10px] text-ink-3" title={s.hint}>{s.hint}</span>
+              <span className="block truncate text-[11px] text-ink-3" title={s.hint}>{s.hint}</span>
             </span>
           </button>
         ))}
         <div className="flex-1" />
-        <p className="px-2 text-[10px] leading-relaxed text-ink-3">全部保存在本机，明文可进版本库。</p>
+        <p className="px-2 text-[11px] leading-relaxed text-ink-3">全部保存在本机，明文可进版本库。</p>
       </aside>
 
       <div className="min-w-0 flex-1 overflow-y-auto">
@@ -543,7 +543,7 @@ export default function Settings() {
           {section === 'workspace' && (
             <>
               <Card className="mt-6 p-6">
-                <h3 className="text-sm font-semibold text-ink-2">工作区</h3>
+                <h2 className="text-sm font-semibold text-ink-2">工作区</h2>
         <Separator className="my-4" />
         <Field label="工作区路径" hint="留空用默认：~/Documents/织卷工作区。相关的说明文档、项目库都在这里落档。">
           <Input value={workspacePath} onChange={(e) => setWorkspacePath(e.target.value)} placeholder="如：~/Documents/织卷工作区" />
@@ -579,7 +579,7 @@ export default function Settings() {
       </Card>
 
         <Card className="mt-4 p-6">
-          <h3 className="text-sm font-semibold text-ink-2">项目库</h3>
+          <h2 className="text-sm font-semibold text-ink-2">项目库</h2>
           <Separator className="my-4" />
           <Field label="库根路径" hint="留空则用工作区下的默认位置（工作区/项目库），老目录还在时会先保持原地；现有项目迁移时可直接填老路径。">
             <Input value={libraryRoot} onChange={(e) => setLibraryRoot(e.target.value)} placeholder="/Users/你/Documents/织卷工作区/项目库" />
@@ -597,7 +597,7 @@ export default function Settings() {
           {section === 'engine' && (
             <>
               <Card className="mt-6 p-6">
-                <h3 className="text-sm font-semibold text-ink-2">大模型</h3>
+                <h2 className="text-sm font-semibold text-ink-2">大模型</h2>
                 <Separator className="my-4" />
                 <Field
                   label="服务商"
@@ -680,7 +680,7 @@ export default function Settings() {
               </Card>
 
       <Card className="mt-4 p-6">
-        <h3 className="flex items-center gap-2 text-sm font-semibold text-ink-2">
+        <h2 className="flex items-center gap-2 text-sm font-semibold text-ink-2">
           引擎状态
           <Button size="sm" variant="ghost" aria-label="刷新引擎状态" onClick={refreshEngine} data-testid="engine-refresh" title="重新检测引擎">
             <RefreshCw className="h-3.5 w-3.5" />
@@ -708,7 +708,7 @@ export default function Settings() {
             <Download className="h-3.5 w-3.5" />
             {diagBusy ? '导出中…' : '导出诊断'}
           </button>
-        </h3>
+        </h2>
         <Separator className="my-4" />
         {diagMsg && (
           <p className="mb-2 break-all text-xs text-ink-2" role="status" data-testid="diagnostics-msg-engine">
@@ -738,7 +738,7 @@ export default function Settings() {
       </Card>
 
       <Card className="mt-4 p-6">
-        <h3 className="text-sm font-semibold text-ink-2">写作引擎与常用工具</h3>
+        <h2 className="text-sm font-semibold text-ink-2">写作引擎与常用工具</h2>
         <Separator className="my-4" />
         <p className="pb-4 text-xs text-ink-3">
           后台写作引擎默认生效（无需开关）：有 zj_* 写作工具、可读章节列计划、可向你确认；开始写一章时自动装配当前章节的创作上下文。
@@ -803,7 +803,7 @@ export default function Settings() {
           {section === 'look' && (
             <>
               <Card className="mt-6 p-6">
-                <h3 className="text-sm font-semibold text-ink-2">外观与采集</h3>
+                <h2 className="text-sm font-semibold text-ink-2">外观与采集</h2>
                 <Separator className="my-4" />
                 <div className="flex items-start justify-between gap-4 pb-4">
                   <div className="min-w-0 flex-1">
@@ -958,7 +958,7 @@ export default function Settings() {
                 </div>
               </Card>
               <Card className="mt-4 p-6">
-                <h3 className="text-sm font-semibold text-ink-2">自定义用词词表</h3>
+                <h2 className="text-sm font-semibold text-ink-2">自定义用词词表</h2>
                 <Separator className="my-4" />
                 <p className="pb-3 text-xs text-ink-3">
                   追踪作者自己的复用语（口头禅、AI 腔等），与内置词表一起供「用词重复核查」统计；只报频次，不改正文。留空则仅用内置词表。
@@ -1050,7 +1050,7 @@ export default function Settings() {
           {section === 'about' && (
             <>
             <Card className="mt-6 p-6">
-              <h3 className="text-sm font-semibold text-ink-2">关于</h3>
+              <h2 className="text-sm font-semibold text-ink-2">关于</h2>
               <Separator className="my-4" />
               <p className="text-sm text-ink-2">
                 织卷{appVer ? ` v${appVer}` : ''} — AI 辅助小说创作工作台。
@@ -1070,7 +1070,7 @@ export default function Settings() {
 
             {/* 诊断与取证（2026-10-27 可见性 C/E）：一次带走现场 + 取证文件有写无读的入口 */}
             <Card className="mt-4 p-6" data-testid="diagnostics-card">
-              <h3 className="text-sm font-semibold text-ink-2">诊断与取证</h3>
+              <h2 className="text-sm font-semibold text-ink-2">诊断与取证</h2>
               <Separator className="my-4" />
               <p className="text-xs leading-5 text-ink-3">
                 「导出诊断」生成一份 JSON 快照：版本 / 平台 / 引擎状态 / 关键路径 / 主进程日志尾部 200 行。
@@ -1116,7 +1116,7 @@ export default function Settings() {
                         <span className="min-w-0 flex-1 truncate text-xs text-ink-2" title={f.path}>
                           {f.label}
                         </span>
-                        <span className="shrink-0 text-[10px] text-ink-3">
+                        <span className="shrink-0 text-[11px] text-ink-3">
                           {f.exists ? `${fmtBytes(f.bytes)} · ${fmtMtime(f.mtime)}` : '尚未生成'}
                         </span>
                         <button
@@ -1138,11 +1138,11 @@ export default function Settings() {
                           </button>
                         )}
                       </div>
-                      <p className="mt-1 break-all text-[10px] leading-4 text-ink-3" title={f.path}>
+                      <p className="mt-1 break-all text-[11px] leading-4 text-ink-3" title={f.path}>
                         {f.path}
                       </p>
                       {tailOpen[f.kind] && f.tail.length > 0 && (
-                        <pre className="mt-2 max-h-56 overflow-auto whitespace-pre-wrap break-all rounded border border-hair bg-surface p-2 text-[10px] leading-relaxed text-ink-2">
+                        <pre className="mt-2 max-h-56 overflow-auto whitespace-pre-wrap break-all rounded border border-hair bg-surface p-2 text-[11px] leading-relaxed text-ink-2">
                           {f.tail.join('\n')}
                         </pre>
                       )}

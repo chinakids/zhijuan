@@ -29,7 +29,7 @@ export default function ErrorNotice({
       type="button"
       onClick={() => onRetry?.(m)}
       className={cn(
-        'ml-1.5 inline-flex items-center rounded-md border px-1.5 py-0.5 text-[10px] font-medium transition-colors hover:border-accent hover:text-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/60 active:opacity-80',
+        'ml-1.5 inline-flex items-center rounded-md border px-1.5 py-0.5 text-[11px] font-medium transition-colors hover:border-accent hover:text-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/60 active:opacity-80',
         info.kind === 'warn' ? 'border-warn/40 text-warn' : 'border-danger/40 text-danger'
       )}
     >
@@ -37,7 +37,7 @@ export default function ErrorNotice({
       重试
     </button>
   ) : m.errorRetry && m.retried ? (
-    <span className="ml-1.5 text-[10px] text-ink-3">已重试</span>
+    <span className="ml-1.5 text-[11px] text-ink-3">已重试</span>
   ) : null
 
   if (info.bare) {
@@ -48,7 +48,7 @@ export default function ErrorNotice({
     return (
       <div className="mt-1 rounded-md border border-warn/40 bg-warn-soft px-2.5 py-1.5 text-[11px] leading-relaxed text-warn">
         <span className="font-medium">本轮未完整生成：{errText}</span>
-        <span className="block text-[10px] text-warn/90">
+        <span className="block text-[11px] text-warn/90">
           {info.hasEditCards ? '已生成的正文修改方案仍保留，可直接查看采纳，或重试后继续' : '已生成的内容保留在上方，可重试后继续'}
           。
         </span>

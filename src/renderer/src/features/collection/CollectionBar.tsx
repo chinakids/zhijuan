@@ -311,17 +311,17 @@ export default function CollectionBar({ requestOpen = 0 }: { requestOpen?: numbe
                   title="点击查看任务卡详情（回填的结果在此）"
                   className="flex items-center gap-2 rounded-lg border border-hair bg-surface px-2.5 py-1.5 text-left transition-colors hover:border-accent/60 hover:bg-surface-2"
                 >
-                  <span className={cn('rounded-full px-1.5 py-0.5 text-[10px]', STATUS_CLS[t.status])}>{STATUS_TXT[t.status]}</span>
+                  <span className={cn('rounded-full px-1.5 py-0.5 text-[11px]', STATUS_CLS[t.status])}>{STATUS_TXT[t.status]}</span>
                   {t.stale && (
                     <span
                       title={`已 ${staleDays(t.mtime, Date.now())} 天未被处理（采集 agent 可能停机/失败），可点右侧「派发/重试」或删除重发起`}
-                      className="rounded-full border border-warn/40 bg-warn-soft px-1.5 py-0.5 text-[10px] font-medium text-warn"
+                      className="rounded-full border border-warn/40 bg-warn-soft px-1.5 py-0.5 text-[11px] font-medium text-warn"
                     >
                       停滞 {staleDays(t.mtime, Date.now())} 天
                     </span>
                   )}
                   <span className="max-w-[220px] truncate text-xs text-ink" title={t.summary}>{t.summary}</span>
-                  <span className="text-[10px] text-ink-3" title={new Date(t.mtime).toLocaleString('sv')}>{new Date(t.mtime).toLocaleDateString('zh-CN')}</span>
+                  <span className="text-[11px] text-ink-3" title={new Date(t.mtime).toLocaleString('sv')}>{new Date(t.mtime).toLocaleDateString('zh-CN')}</span>
                 </button>
                 {canDispatch && (
                   <Button
@@ -335,14 +335,14 @@ export default function CollectionBar({ requestOpen = 0 }: { requestOpen?: numbe
                         ? '重试：清掉失败状态，重新交给采集子 agent'
                         : '派发给子 agent：建独立会话联网检索，写素材卡并回填本任务'
                     }
-                    className="h-7 shrink-0 gap-1 px-2 text-[10px] [&_svg]:size-3"
+                    className="h-7 shrink-0 gap-1 px-2 text-[11px] [&_svg]:size-3"
                   >
                     {busy ? <Loader2 className="animate-spin" /> : t.status === 'failed' ? <RotateCcw /> : <Play />}
                     {busy ? '采集…' : t.status === 'failed' ? '重试' : '派发'}
                   </Button>
                 )}
                 {t.status === 'running' && (
-                  <span className="flex items-center gap-1 text-[10px] text-accent" title="采集子 agent 正在执行这张卡">
+                  <span className="flex items-center gap-1 text-[11px] text-accent" title="采集子 agent 正在执行这张卡">
                     <Loader2 className="h-3 w-3 animate-spin" /> 进行中
                   </span>
                 )}
@@ -422,8 +422,8 @@ export default function CollectionBar({ requestOpen = 0 }: { requestOpen?: numbe
                 return (
                   <>
                     <div className="flex flex-wrap items-center gap-1.5">
-                      <span className={cn('rounded-full px-1.5 py-0.5 text-[10px]', STATUS_CLS[d.status] ?? STATUS_CLS.pending)}>{d.status}</span>
-                      {d.category && <span className="rounded-full bg-surface-2 px-1.5 py-0.5 text-[10px] text-ink-2">{d.category}</span>}
+                      <span className={cn('rounded-full px-1.5 py-0.5 text-[11px]', STATUS_CLS[d.status] ?? STATUS_CLS.pending)}>{d.status}</span>
+                      {d.category && <span className="rounded-full bg-surface-2 px-1.5 py-0.5 text-[11px] text-ink-2">{d.category}</span>}
                     </div>
                     {isTaskStale(d.status, view.mtime, Date.now()) && (
                       <p className="rounded-md border border-warn/40 bg-warn-soft px-2.5 py-1.5 text-xs text-warn">

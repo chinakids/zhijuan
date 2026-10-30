@@ -246,11 +246,11 @@ export default function CommandPalette() {
                   <BookOpen className="h-4 w-4 text-ink-3" />
                   <span className="truncate" title={c.fm ? `第${c.fm['章号'] ?? '?'}章 · ${c.fm['题名'] ?? c.name}` : c.name}>{c.fm ? `第${c.fm['章号'] ?? '?'}章 · ${c.fm['题名'] ?? c.name}` : c.name}</span>
                   {c.fm?.['切片'] ? (
-                    <span className="ml-auto max-w-28 shrink-0 truncate rounded-full bg-surface-2 px-1.5 py-0.5 text-[10px] text-ink-3" title={`时间切片：${c.fm['切片']}`}>
+                    <span className="ml-auto max-w-28 shrink-0 truncate rounded-full bg-surface-2 px-1.5 py-0.5 text-[11px] text-ink-3" title={`时间切片：${c.fm['切片']}`}>
                       切片：{c.fm['切片']}
                     </span>
                   ) : (
-                    <span className="ml-auto shrink-0 text-[10px] text-ink-3">未设切片</span>
+                    <span className="ml-auto shrink-0 text-[11px] text-ink-3">未设切片</span>
                   )}
                   <span className="ml-2 shrink-0 text-[11px] text-ink-3">{c.wordCount} 字</span>
                 </CommandItem>
@@ -289,7 +289,7 @@ export default function CommandPalette() {
                       >
                         <Icon className="h-4 w-4 shrink-0 text-ink-3" />
                         <span className="min-w-0 truncate" title={h.file}>{h.name}</span>
-                        <span className="ml-1 shrink-0 rounded-full bg-surface-2 px-1.5 py-0.5 text-[10px] text-ink-2">
+                        <span className="ml-1 shrink-0 rounded-full bg-surface-2 px-1.5 py-0.5 text-[11px] text-ink-2">
                           {h.field === 'name' ? '文件名' : '正文'}
                         </span>
                         <span className="ml-auto max-w-44 shrink-0 truncate text-[11px] text-ink-3">{h.snippet}</span>

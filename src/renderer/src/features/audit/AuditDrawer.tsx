@@ -189,9 +189,9 @@ export default function AuditDrawer({ projectId, open, tab, onClose, onTab, onTo
   const diffItemCard = (it: AuditItem, extra?: { prevSeverity?: AuditItem['severity']; severityChanged?: boolean }, keyIdx: string | number = 0) => (
     <div key={keyIdx} className="mb-2 rounded-lg border border-hair bg-surface p-3">
       <div className="flex items-center gap-2">
-        <span className={cn('rounded px-1.5 py-0.5 text-[10px] font-medium', SEV_CN[it.severity])}>{it.severity}</span>
+        <span className={cn('rounded px-1.5 py-0.5 text-[11px] font-medium', SEV_CN[it.severity])}>{it.severity}</span>
         <span className="text-xs font-medium text-accent">{TYPE_TXT[it.type] ?? it.type}</span>
-        {it.viewer && <span className="rounded bg-surface-2 px-1.5 py-0.5 text-[10px] text-ink-3">{VIEWER_TXT[it.viewer] ?? it.viewer}</span>}
+        {it.viewer && <span className="rounded bg-surface-2 px-1.5 py-0.5 text-[11px] text-ink-3">{VIEWER_TXT[it.viewer] ?? it.viewer}</span>}
         {extra?.prevSeverity && extra.severityChanged && (
           <span className="flex items-center gap-1 text-xs text-warn" title="严重度等级与上次不同">严重度 {extra.prevSeverity} → {it.severity}</span>
         )}
@@ -257,7 +257,7 @@ export default function AuditDrawer({ projectId, open, tab, onClose, onTab, onTo
         <div className="mb-3 flex flex-wrap items-center gap-2 text-xs">
           <span className="rounded bg-surface-2 px-2 py-1 text-ink-2">新增 <b className="text-warn">{c.added}</b></span>
           <span className="rounded bg-surface-2 px-2 py-1 text-ink-2">已解决 <b className="text-success">{c.resolved}</b></span>
-          <span className="rounded bg-surface-2 px-2 py-1 text-ink-2">依旧 <b className="text-accent">{c.same}</b>{sevChanged > 0 && <b className="ml-1 rounded bg-warn-soft px-1.5 py-0.5 text-[10px] font-medium text-warn">严重度变化 {sevChanged}</b>}</span>
+          <span className="rounded bg-surface-2 px-2 py-1 text-ink-2">依旧 <b className="text-accent">{c.same}</b>{sevChanged > 0 && <b className="ml-1 rounded bg-warn-soft px-1.5 py-0.5 text-[11px] font-medium text-warn">严重度变化 {sevChanged}</b>}</span>
         </div>
         {diff.shiftHint > 0 && (
           <p className="mb-3 rounded-lg border border-warn/40 bg-warn/5 px-3 py-2 text-xs leading-relaxed text-ink-2">
@@ -412,10 +412,10 @@ export default function AuditDrawer({ projectId, open, tab, onClose, onTab, onTo
           {cur?.items.map((it, i) => (
             <div key={i} className="mb-2 rounded-lg border border-hair bg-surface p-3">
               <div className="flex items-center gap-2">
-                <span className={cn('rounded px-1.5 py-0.5 text-[10px] font-medium', SEV_CN[it.severity])}>{it.severity}</span>
+                <span className={cn('rounded px-1.5 py-0.5 text-[11px] font-medium', SEV_CN[it.severity])}>{it.severity}</span>
                 <span className="text-xs font-medium text-accent">{TYPE_TXT[it.type] ?? it.type}</span>
                 {it.viewer && (
-                  <span className="rounded bg-surface-2 px-1.5 py-0.5 text-[10px] text-ink-3">{VIEWER_TXT[it.viewer] ?? it.viewer}</span>
+                  <span className="rounded bg-surface-2 px-1.5 py-0.5 text-[11px] text-ink-3">{VIEWER_TXT[it.viewer] ?? it.viewer}</span>
                 )}
                 <span className="flex-1" />
                 {onToAgent && (

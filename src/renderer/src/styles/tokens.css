@@ -14,8 +14,11 @@
   --well: #f1eee7;
   /* 文字 */
   --ink: #322e27;
-  --ink-2: #6d675c;
-  --ink-3: #867e6e; /* 次要文字：加深到 WCAG≈4:1（原 #a49e92 仅 2.4，小字不达标，按 ui-ux-pro-max 规则调） */
+  --ink-2: #605a50;
+  /* 次要文字：2026-10-30 按 WCAG AA 实测回调——#867e6e 在纸面仅 3.47–3.99:1（需 4.5），
+     10–11px 元信息实际读不清；#726b5d 全底最差 4.56:1。ink-2 同步压到 #605a50，
+     保住 ink/ink-2/ink-3 三级层次（12.3 / 6.2 / 4.6）。 */
+  --ink-3: #726b5d;
   /* 发丝边框 */
   --hair: color-mix(in srgb, #322e27 12%, transparent);
   --hair-strong: color-mix(in srgb, #322e27 22%, transparent);
@@ -26,9 +29,9 @@
   /* 状态色（小剂量） */
   --danger: #b5382e;
   --danger-soft: #f6e6e3;
-  --success: #2f7d4f;
+  --success: #2d774b;
   --success-soft: #e3ede6;
-  --warn: #9a6a0a;
+  --warn: #8f6209;
   --warn-soft: #f6edd8;
   /* 其它 */
   --selection: color-mix(in srgb, var(--accent) 22%, transparent);
@@ -42,14 +45,14 @@
   --well: #242220;
   --ink: #e9e6df;
   --ink-2: #a39e94;
-  --ink-3: #858070;
+  --ink-3: #8f8a79;
   --hair: color-mix(in srgb, #e9e6df 13%, transparent);
   --hair-strong: color-mix(in srgb, #e9e6df 24%, transparent);
   --accent: #5caea4;
   --accent-ink: #101615;
   --accent-soft: color-mix(in srgb, #5caea4 18%, transparent);
-  --danger: #e07063;
-  --danger-soft: color-mix(in srgb, #e07063 16%, transparent);
+  --danger: #e57f73;
+  --danger-soft: color-mix(in srgb, #e57f73 16%, transparent);
   --success: #66b588;
   --success-soft: color-mix(in srgb, #66b588 15%, transparent);
   --warn: #d3a077;

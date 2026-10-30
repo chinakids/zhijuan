@@ -453,7 +453,7 @@ export default function Outline() {
           <BookMarked className="h-4 w-4 text-accent" />
           <span className="text-xs font-medium uppercase tracking-wide text-ink-3">章卡</span>
           <span className="flex-1" />
-          <span className="text-[10px] text-ink-3">{chapters.length} 章 · {outlineFiles.filter((f) => !f.endsWith('索引.md') && !f.endsWith('_导演.md') && !f.endsWith('_分幕.md') && !f.startsWith('大纲/审读_')).length} 已回建</span>
+          <span className="text-[11px] text-ink-3">{chapters.length} 章 · {outlineFiles.filter((f) => !f.endsWith('索引.md') && !f.endsWith('_导演.md') && !f.endsWith('_分幕.md') && !f.startsWith('大纲/审读_')).length} 已回建</span>
           <ColHideButton label="章卡" onClick={() => setColHidden(true)} />
         </div>
         <div className="min-h-0 flex-1 overflow-y-auto px-2 py-2">
@@ -519,12 +519,12 @@ export default function Outline() {
                         <span className="ml-auto flex shrink-0 items-center gap-1">
                           {isCurrent && (
                             <span
-                              className="shrink-0 rounded-full bg-accent-soft px-1.5 py-0.5 text-[10px] text-accent"
+                              className="shrink-0 rounded-full bg-accent-soft px-1.5 py-0.5 text-[11px] text-accent"
                               data-testid="current-badge"
                               title="正文页正在写的章"
                             >正在写</span>
                           )}
-                          {!done && <span className="shrink-0 rounded-full bg-warn-soft px-1.5 py-0.5 text-[10px] text-warn">待回建</span>}
+                          {!done && <span className="shrink-0 rounded-full bg-warn-soft px-1.5 py-0.5 text-[11px] text-warn">待回建</span>}
                         </span>
                       </button>
                       <DropdownMenu>
@@ -565,7 +565,7 @@ export default function Outline() {
                           <Clapperboard className="h-3 w-3 shrink-0" />
                           <span className="min-w-0 flex-1 truncate">导演板</span>
                           {staleBoards.has(c.name) && (
-                            <span className="shrink-0 rounded-full bg-warn-soft px-1.5 py-0.5 text-[10px] text-warn">偏旧</span>
+                            <span className="shrink-0 rounded-full bg-warn-soft px-1.5 py-0.5 text-[11px] text-warn">偏旧</span>
                           )}
                         </button>
                         <DropdownMenu>
@@ -637,7 +637,7 @@ export default function Outline() {
           })}
           {auditReports.length > 0 && (
             <div className="mt-2 border-t border-hair pt-2">
-              <div className="px-3 pb-1 text-[10px] text-ink-3">审读存档</div>
+              <div className="px-3 pb-1 text-[11px] text-ink-3">审读存档</div>
               {auditReports.map((f) => (
                 <div key={f} className="flex items-center">
                   <button

@@ -16,7 +16,8 @@
     "test:watch": "vitest",
     "verify": "npm run typecheck",
     "smoke:ui": "node scripts/smoke-ui.mjs",
-    "dsh:boot": "node scripts/dsh-boot-check.mjs"
+    "dsh:boot": "node scripts/dsh-boot-check.mjs",
+    "design:gate": "node scripts/ui-design-gate.mjs"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",

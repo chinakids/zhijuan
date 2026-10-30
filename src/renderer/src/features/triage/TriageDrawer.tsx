@@ -140,7 +140,7 @@ export default function TriageDrawer({ projectId, open, onClose }: Props) {
           {res?.items.map((it, i) => (
             <div key={i} className="mb-2 rounded-lg border border-hair bg-surface p-3">
               <div className="flex items-center gap-2">
-                <span className={cn('rounded px-1.5 py-0.5 text-[10px] font-medium', VERDICT_CN[it.verdict])}>{VERDICT_TXT[it.verdict]}</span>
+                <span className={cn('rounded px-1.5 py-0.5 text-[11px] font-medium', VERDICT_CN[it.verdict])}>{VERDICT_TXT[it.verdict]}</span>
                 <span className="text-[11px] font-medium text-accent">{it.category}</span>
                 <span className="flex-1" />
                 {it.target &&

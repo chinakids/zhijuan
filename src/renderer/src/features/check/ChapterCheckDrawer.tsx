@@ -269,7 +269,7 @@ export default function ChapterCheckDrawer({ projectId, chapter, chapterTitle, o
     return (
       <div key={k} className="mb-2 rounded-lg border border-hair bg-surface p-3">
         <div className="flex items-center gap-2">
-          <span className={cn('rounded px-1.5 py-0.5 text-[10px] font-medium', SEV_CN[it.severity])}>{it.severity}</span>
+          <span className={cn('rounded px-1.5 py-0.5 text-[11px] font-medium', SEV_CN[it.severity])}>{it.severity}</span>
           <span className="text-xs font-medium text-accent">{TYPE_TXT[it.type] ?? it.type}</span>
           <span className="flex-1" />
           {it.target &&

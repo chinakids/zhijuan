@@ -333,9 +333,9 @@ export default function SkillSettingsCard() {
               <div className="min-w-0 flex-1">
                 <div className="flex items-center gap-1.5">
                   <span className="truncate text-sm font-medium text-ink-2" title={s.name}>{s.name}</span>
-                  {s.disabled && <Badge variant="secondary" className="shrink-0 px-1.5 py-0 text-[10px]">已停用</Badge>}
+                  {s.disabled && <Badge variant="secondary" className="shrink-0 px-1.5 py-0 text-[11px]">已停用</Badge>}
                   {s.invalid && (
-                    <Badge variant="warn" className="shrink-0 px-1.5 py-0 text-[10px]" title={s.invalid}>未生效</Badge>
+                    <Badge variant="warn" className="shrink-0 px-1.5 py-0 text-[11px]" title={s.invalid}>未生效</Badge>
                   )}
                 </div>
                 <p className="truncate text-xs text-ink-3" title={s.description}>{s.description}</p>
@@ -427,9 +427,9 @@ export default function SkillSettingsCard() {
                 <div className="flex items-center gap-1.5">
                   <span className="truncate text-sm text-ink-2" title={d.fileName}>{d.fileName}</span>
                   {d.kind === 'report' ? (
-                    <Badge variant="secondary" className="shrink-0 px-1.5 py-0 text-[10px]">报告</Badge>
+                    <Badge variant="secondary" className="shrink-0 px-1.5 py-0 text-[11px]">报告</Badge>
                   ) : (
-                    <Badge variant="warn" className="shrink-0 px-1.5 py-0 text-[10px]" title="尚未转正，不参与匹配与注入">草稿</Badge>
+                    <Badge variant="warn" className="shrink-0 px-1.5 py-0 text-[11px]" title="尚未转正，不参与匹配与注入">草稿</Badge>
                   )}
                 </div>
                 <p className="truncate text-xs text-ink-3" title={new Date(d.mtimeMs).toLocaleString('zh-CN')}>
