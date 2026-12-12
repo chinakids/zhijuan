@@ -4,6 +4,8 @@
 
 # 织卷 · ZHĪJUǍN
 
+<img src="docs/banner.jpg" width="100%" alt="织卷 ZHĪJUǍN" />
+
 ### 让设定跟着正文一起生长的 AI 创作工作台
 
 *正文是唯一的源头，设定是随之涌动的流。*
@@ -15,8 +17,6 @@
 [![Tests](https://img.shields.io/badge/unit%20tests-129%20files-brightgreen.svg)]()
 [![Smokes](https://img.shields.io/badge/UI%20smokes-320-orange.svg)]()
 [![Local-first](https://img.shields.io/badge/local--first-Markdown%20plaintext-9cf.svg)]()
-
-<img src="docs/banner.jpg" width="100%" alt="织卷 ZHĪJUǍN" />
 
 </div>
 
