@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="docs/banner.jpg" alt="织卷 ZHĪJUǍN" width="100%" />
-
 <img src="docs/icon.svg" width="104" alt="织卷 app icon" />
 
 # 织卷 · ZHĪJUǍN
@@ -17,6 +15,8 @@
 [![Tests](https://img.shields.io/badge/unit%20tests-129%20files-brightgreen.svg)]()
 [![Smokes](https://img.shields.io/badge/UI%20smokes-320-orange.svg)]()
 [![Local-first](https://img.shields.io/badge/local--first-Markdown%20plaintext-9cf.svg)]()
+
+<img src="docs/banner.jpg" width="100%" alt="织卷 ZHĪJUǍN" />
 
 </div>
 
